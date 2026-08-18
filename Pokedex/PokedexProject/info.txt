@@ -1,0 +1,7 @@
+commands
+
+source  venv/bin/activate               
+django-admin startproject PokedexProject
+
+
+python3 manage.py runserver
